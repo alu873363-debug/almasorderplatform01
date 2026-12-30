@@ -1,0 +1,3 @@
+# Cloudflare Pages SPA routing fallback
+# Static files (assets, icons, sw.js, manifest.webmanifest, Code.gs, Index.html) are served directly first.
+/*    /index.html   200
